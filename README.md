@@ -1,4 +1,4 @@
-# BookHub – Full Stack Book Store Management System
+# BookHub – Full Stack Ai powered Book Manager
 
 College project: React (Vite) frontend, Spring Boot backend, MySQL, Cohere AI summarization.
 
